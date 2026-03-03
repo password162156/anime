@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZENITHDUB - Professional</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+    <div class="logo" onclick="location.reload()">ZENITH<span>DUB</span></div>
+    <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Anime qidirish...">
+    </div>
+    <div class="header-right">
+        <div id="adminBtn" class="admin-icon hidden"><i class="fas fa-plus-circle"></i></div>
+        <div class="user-avatar" id="authBtn">ZD</div>
+    </div>
+</header>
+
+<main class="container">
+    <section id="playerView" class="hidden">
+        <button class="back-btn" id="goBack"><i class="fas fa-arrow-left"></i> Orqaga</button>
+        <div class="player-layout">
+            <div class="video-side">
+                <h2 id="currentTitle"></h2>
+                <div class="video-box">
+                    <iframe id="mainIframe" src="" frameborder="0" allowfullscreen></iframe>
+                </div>
+            </div>
+            <div class="episodes-side">
+                <h3>Qismlar</h3>
+                <div id="epList"></div>
+            </div>
+        </div>
+    </section>
+
+    <div id="homeView">
+        <h2 class="main-title">Yangi qo'shilganlar</h2>
+        <div class="anime-grid" id="mainGrid"></div>
+    </div>
+</main>
+
+<div id="adminModal" class="modal-overlay hidden">
+    <div class="modal-card">
+        <h3>Yangi Anime</h3>
+        <input type="text" id="addTitle" placeholder="Anime nomi">
+        <input type="text" id="addImg" placeholder="Poster URL (Rasm linki)">
+        <textarea id="addEps" placeholder="YouTube Video IDlarini yozing (Har biri yangi qatorda)"></textarea>
+        <div class="modal-footer">
+            <button id="saveBtn" class="btn-save">Saqlash</button>
+            <button id="cancelBtn" class="btn-cancel">Bekor qilish</button>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
